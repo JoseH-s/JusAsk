@@ -1,0 +1,1526 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R
+   /MediaBox [0 0 595.28 841.89]
+   /Contents 4 0 R
+   /Resources << /Font << /F1 9 0 R /F2 10 0 R /F3 11 0 R >> >>
+>>
+endobj
+4 0 obj
+<< /Length 6315 >>
+stream
+BT
+/F2 20.00 Tf
+0.060 0.090 0.160 rg
+40.00 801.89 Td
+(Jus-Ask LegalTech) Tj
+ET
+BT
+/F2 9.00 Tf
+0.150 0.390 0.920 rg
+40.00 785.89 Td
+(PLANO DE NEGÓCIOS EXECUTIVO & VIABILIDADE DE MERCADO) Tj
+ET
+BT
+/F1 8.00 Tf
+0.400 0.450 0.500 rg
+405.28 801.89 Td
+(Segmento: SaaS B2B LegalTech) Tj
+ET
+BT
+/F1 8.00 Tf
+0.400 0.450 0.500 rg
+405.28 790.89 Td
+(Versão: 1.0 \(Novembro/2026\)) Tj
+ET
+BT
+/F2 8.00 Tf
+0.150 0.390 0.920 rg
+405.28 779.89 Td
+(Mercado: Advocacia Singular & Sociedades) Tj
+ET
+2.00 w
+0.150 0.390 0.920 RG
+40.00 769.89 m 555.28 769.89 l S
+BT
+/F2 13.50 Tf
+0.060 0.090 0.160 rg
+40.00 743.89 Td
+(1. Sumário Executivo) Tj
+ET
+1.00 w
+0.850 0.880 0.920 RG
+40.00 737.89 m 555.28 737.89 l S
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 725.89 Td
+(O Jus-Ask é uma plataforma SaaS B2B de relacionamento jurídico inteligente que conecta tanto advogados) Tj
+ET
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 712.39 Td
+(singulares \(autônomos e Sociedades Unipessoais de Advocacia - SUA\) quanto sociedades de advogados aos seus) Tj
+ET
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 698.89 Td
+(clientes finais através do WhatsApp e portais web integrados. A solução utiliza Inteligência Artificial) Tj
+ET
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 685.39 Td
+(generativa contextualizada \(Grounded LLM\) conectada em tempo real à base de dados processuais públicos do) Tj
+ET
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 671.89 Td
+(DataJud \(Conselho Nacional de Justiça - CNJ\) e aos sistemas de tribunais de justiça estaduais e federais.) Tj
+ET
+0.50 w
+0.940 0.960 1.000 rg
+40.00 596.89 515.28 57.50 re f
+0.50 w
+0.150 0.390 0.920 rg
+40.00 596.89 4.00 57.50 re f
+BT
+/F2 9.50 Tf
+0.120 0.250 0.690 rg
+52.00 642.39 Td
+(A Dor Crônica do Atendimento Jurídico:) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+52.00 629.39 Td
+(Pesquisas indicam que até 40% do tempo de atendimento em escritórios e profissionais autônomos é consumido) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+52.00 616.89 Td
+(respondendo mensagens repetitivas no WhatsApp sobre o andamento processual \("Doutor, como está meu) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+52.00 604.39 Td
+(processo?"\). Isso gera sobrecarga operacional diária e dispersão da equipe.) Tj
+ET
+0.50 w
+1.000 0.980 0.920 rg
+40.00 529.39 515.28 57.50 re f
+0.50 w
+0.960 0.620 0.040 rg
+40.00 529.39 4.00 57.50 re f
+BT
+/F2 9.50 Tf
+0.550 0.300 0.020 rg
+52.00 574.89 Td
+(A Dor Específica do Advogado Singular \(Autônomo / SUA\):) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+52.00 561.89 Td
+(Mais de 68% dos advogados no Brasil trabalham sozinhos \(advogado faz-tudo\). Sem secretária para filtrar) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+52.00 549.39 Td
+(ligações e mensagens, o profissional é interrompido durante audiências e confecção de petições, arriscando) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+52.00 536.89 Td
+(perda de prazos e sofrendo degradação da qualidade de vida ao misturar WhatsApp pessoal e profissional.) Tj
+ET
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 519.39 Td
+(A Solução Jus-Ask: Atua como uma secretária jurídica digital 24/7. O cliente envia uma mensagem com a) Tj
+ET
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 505.89 Td
+(trava de segurança #jus, a IA consulta a base do CNJ/DataJud e devolve uma resposta estruturada,) Tj
+ET
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 492.39 Td
+(humanizada e livre de jargões técnicos em menos de 3 segundos, mantendo o advogado 100% focado na) Tj
+ET
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 478.89 Td
+(atividade-fim.) Tj
+ET
+BT
+/F2 13.50 Tf
+0.060 0.090 0.160 rg
+40.00 451.39 Td
+(2. Análise de Mercado \(Market Sizing\)) Tj
+ET
+1.00 w
+0.850 0.880 0.920 RG
+40.00 445.39 m 555.28 445.39 l S
+0.60 w
+0.980 0.990 1.000 rg
+0.850 0.880 0.920 RG
+40.00 365.39 165.09 68.00 re B
+BT
+/F2 9.00 Tf
+0.150 0.200 0.250 rg
+50.00 419.39 Td
+(TAM \(Mercado Total\)) Tj
+ET
+BT
+/F2 14.00 Tf
+0.150 0.390 0.920 rg
+50.00 403.39 Td
+(R$ 3,2 Bi) Tj
+ET
+BT
+/F1 8.00 Tf
+0.400 0.450 0.500 rg
+122.56 403.39 Td
+(/ano) Tj
+ET
+BT
+/F1 7.50 Tf
+0.400 0.450 0.500 rg
+50.00 389.39 Td
+(Mercado global de software e serviços) Tj
+ET
+BT
+/F1 7.50 Tf
+0.400 0.450 0.500 rg
+50.00 379.89 Td
+(digitais para advocacia no Brasil.) Tj
+ET
+1.00 w
+0.950 0.970 1.000 rg
+0.250 0.500 0.950 RG
+215.09 365.39 165.09 68.00 re B
+BT
+/F2 9.00 Tf
+0.150 0.200 0.250 rg
+225.09 419.39 Td
+(SAM \(Endereçável\)) Tj
+ET
+BT
+/F2 14.00 Tf
+0.150 0.390 0.920 rg
+225.09 403.39 Td
+(R$ 850 Mi) Tj
+ET
+BT
+/F1 8.00 Tf
+0.400 0.450 0.500 rg
+297.65 403.39 Td
+(/ano) Tj
+ET
+BT
+/F1 7.50 Tf
+0.400 0.450 0.500 rg
+225.09 389.39 Td
+(Automação e gestão para advogados) Tj
+ET
+BT
+/F1 7.50 Tf
+0.400 0.450 0.500 rg
+225.09 379.89 Td
+(singulares e médios escritórios.) Tj
+ET
+0.60 w
+0.980 0.990 1.000 rg
+0.850 0.880 0.920 RG
+390.19 365.39 165.09 68.00 re B
+BT
+/F2 9.00 Tf
+0.150 0.200 0.250 rg
+400.19 419.39 Td
+(SOM \(Meta 3 Anos\)) Tj
+ET
+BT
+/F2 14.00 Tf
+0.150 0.390 0.920 rg
+400.19 403.39 Td
+(R$ 12,5 Mi) Tj
+ET
+BT
+/F1 8.00 Tf
+0.400 0.450 0.500 rg
+480.59 403.39 Td
+(/ano) Tj
+ET
+BT
+/F1 7.50 Tf
+0.400 0.450 0.500 rg
+400.19 389.39 Td
+(Meta de captação de 2.500 bancas e) Tj
+ET
+BT
+/F1 7.50 Tf
+0.400 0.450 0.500 rg
+400.19 379.89 Td
+(advogados no 3º ano de operação.) Tj
+ET
+0.50 w
+0.150 0.390 0.920 rg
+44.00 353.39 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 353.39 Td
+(Densidade Profissional: O Brasil possui mais de 1,4 milhão de advogados ativos inscritos na OAB, a maior) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 340.89 Td
+(proporção per capita do mundo.) Tj
+ET
+0.50 w
+0.150 0.390 0.920 rg
+44.00 325.39 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 325.39 Td
+(Força da Advocacia Singular: Mais de 68% dos profissionais atuam de forma individual \(autônomos ou sob a Lei) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 312.89 Td
+(13.247/2016 da Sociedade Unipessoal\).) Tj
+ET
+0.50 w
+0.150 0.390 0.920 rg
+44.00 297.39 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 297.39 Td
+(Volume Processual Imparável: Mais de 80 milhões de processos ativos em tramitação no país, gerando dezenas) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 284.89 Td
+(de milhões de dúvidas mensais de clientes.) Tj
+ET
+0.80 w
+0.880 0.910 0.940 RG
+40.00 62.00 m 555.28 62.00 l S
+BT
+/F1 8.00 Tf
+0.550 0.600 0.650 rg
+40.00 50.00 Td
+(Jus-Ask LegalTech — Documento Executivo Confidencial) Tj
+ET
+BT
+/F1 8.00 Tf
+0.550 0.600 0.650 rg
+495.28 50.00 Td
+(Página 1 de 3) Tj
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R
+   /MediaBox [0 0 595.28 841.89]
+   /Contents 6 0 R
+   /Resources << /Font << /F1 9 0 R /F2 10 0 R /F3 11 0 R >> >>
+>>
+endobj
+6 0 obj
+<< /Length 10911 >>
+stream
+BT
+/F2 13.50 Tf
+0.060 0.090 0.160 rg
+40.00 791.89 Td
+(3. Diferenciais Competitivos) Tj
+ET
+1.00 w
+0.850 0.880 0.920 RG
+40.00 785.89 m 555.28 785.89 l S
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 773.89 Td
+(A matriz abaixo compara o posicionamento do Jus-Ask frente aos métodos e soluções existentes no) Tj
+ET
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 760.39 Td
+(ecossistema jurídico brasileiro:) Tj
+ET
+0.50 w
+0.930 0.950 0.980 rg
+40.00 722.89 515.00 20.00 re f
+0.80 w
+0.800 0.840 0.900 RG
+40.00 722.89 515.00 20.00 re S
+BT
+/F2 8.50 Tf
+0.060 0.090 0.160 rg
+46.00 728.89 Td
+(Critério / Capacidade) Tj
+ET
+BT
+/F2 8.50 Tf
+0.060 0.090 0.160 rg
+166.00 728.89 Td
+(Atendimento Manual) Tj
+ET
+0.50 w
+0.800 0.840 0.900 RG
+160.00 742.89 m 160.00 722.89 l S
+BT
+/F2 8.50 Tf
+0.060 0.090 0.160 rg
+261.00 728.89 Td
+(Chatbots Genéricos) Tj
+ET
+0.50 w
+0.800 0.840 0.900 RG
+255.00 742.89 m 255.00 722.89 l S
+BT
+/F2 8.50 Tf
+0.060 0.090 0.160 rg
+356.00 728.89 Td
+(ERPs Tradicionais) Tj
+ET
+0.50 w
+0.800 0.840 0.900 RG
+350.00 742.89 m 350.00 722.89 l S
+BT
+/F2 8.50 Tf
+0.060 0.090 0.160 rg
+461.00 728.89 Td
+(Jus-Ask LegalTech) Tj
+ET
+0.50 w
+0.800 0.840 0.900 RG
+455.00 742.89 m 455.00 722.89 l S
+0.50 w
+1.000 1.000 1.000 rg
+40.00 704.89 515.00 18.00 re f
+0.50 w
+0.920 0.950 1.000 rg
+455.00 704.89 100.00 18.00 re f
+0.50 w
+0.850 0.880 0.920 RG
+40.00 704.89 515.00 18.00 re S
+BT
+/F2 8.00 Tf
+0.150 0.200 0.250 rg
+46.00 710.39 Td
+(Tempo de Resposta) Tj
+ET
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+166.00 710.39 Td
+(Horas ou dias) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+160.00 722.89 m 160.00 704.89 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+261.00 710.39 Td
+(Imediato \(robotizado\)) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+255.00 722.89 m 255.00 704.89 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+356.00 710.39 Td
+(Não atende cliente) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+350.00 722.89 m 350.00 704.89 l S
+BT
+/F2 8.00 Tf
+0.110 0.310 0.850 rg
+461.00 710.39 Td
+(3 a 5 segundos) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+455.00 722.89 m 455.00 704.89 l S
+0.50 w
+0.970 0.980 0.990 rg
+40.00 686.89 515.00 18.00 re f
+0.50 w
+0.920 0.950 1.000 rg
+455.00 686.89 100.00 18.00 re f
+0.50 w
+0.850 0.880 0.920 RG
+40.00 686.89 515.00 18.00 re S
+BT
+/F2 8.00 Tf
+0.150 0.200 0.250 rg
+46.00 692.39 Td
+(Consulta Direta DataJud/CNJ) Tj
+ET
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+166.00 692.39 Td
+(Não) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+160.00 704.89 m 160.00 686.89 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+261.00 692.39 Td
+(Não) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+255.00 704.89 m 255.00 686.89 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+356.00 692.39 Td
+(Apenas p/ advogado) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+350.00 704.89 m 350.00 686.89 l S
+BT
+/F2 8.00 Tf
+0.110 0.310 0.850 rg
+461.00 692.39 Td
+(Nativa p/ o cliente) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+455.00 704.89 m 455.00 686.89 l S
+0.50 w
+1.000 1.000 1.000 rg
+40.00 668.89 515.00 18.00 re f
+0.50 w
+0.920 0.950 1.000 rg
+455.00 668.89 100.00 18.00 re f
+0.50 w
+0.850 0.880 0.920 RG
+40.00 668.89 515.00 18.00 re S
+BT
+/F2 8.00 Tf
+0.150 0.200 0.250 rg
+46.00 674.39 Td
+(Tradução de Jargão Jurídico) Tj
+ET
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+166.00 674.39 Td
+(Manual \(lenta\)) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+160.00 686.89 m 160.00 668.89 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+261.00 674.39 Td
+(Não possui) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+255.00 686.89 m 255.00 668.89 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+356.00 674.39 Td
+(Não possui) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+350.00 686.89 m 350.00 668.89 l S
+BT
+/F2 8.00 Tf
+0.110 0.310 0.850 rg
+461.00 674.39 Td
+(Sim \(IA Gemini Flash\)) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+455.00 686.89 m 455.00 668.89 l S
+0.50 w
+0.970 0.980 0.990 rg
+40.00 650.89 515.00 18.00 re f
+0.50 w
+0.920 0.950 1.000 rg
+455.00 650.89 100.00 18.00 re f
+0.50 w
+0.850 0.880 0.920 RG
+40.00 650.89 515.00 18.00 re S
+BT
+/F2 8.00 Tf
+0.150 0.200 0.250 rg
+46.00 656.39 Td
+(Trava Anti-Invasão \(#jus\)) Tj
+ET
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+166.00 656.39 Td
+(Inexistente) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+160.00 668.89 m 160.00 650.89 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+261.00 656.39 Td
+(Responde tudo) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+255.00 668.89 m 255.00 650.89 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+356.00 656.39 Td
+(Não se aplica) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+350.00 668.89 m 350.00 650.89 l S
+BT
+/F2 8.00 Tf
+0.110 0.310 0.850 rg
+461.00 656.39 Td
+(Protege conversas pessoais) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+455.00 668.89 m 455.00 650.89 l S
+0.50 w
+1.000 1.000 1.000 rg
+40.00 632.89 515.00 18.00 re f
+0.50 w
+0.920 0.950 1.000 rg
+455.00 632.89 100.00 18.00 re f
+0.50 w
+0.850 0.880 0.920 RG
+40.00 632.89 515.00 18.00 re S
+BT
+/F2 8.00 Tf
+0.150 0.200 0.250 rg
+46.00 638.39 Td
+(Conformidade OAB / LGPD) Tj
+ET
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+166.00 638.39 Td
+(Vulnerável) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+160.00 650.89 m 160.00 632.89 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+261.00 638.39 Td
+(Baixa) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+255.00 650.89 m 255.00 632.89 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+356.00 638.39 Td
+(Alta) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+350.00 650.89 m 350.00 632.89 l S
+BT
+/F2 8.00 Tf
+0.110 0.310 0.850 rg
+461.00 638.39 Td
+(Blindagem Multi-Tenant) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+455.00 650.89 m 455.00 632.89 l S
+0.50 w
+0.970 0.980 0.990 rg
+40.00 614.89 515.00 18.00 re f
+0.50 w
+0.920 0.950 1.000 rg
+455.00 614.89 100.00 18.00 re f
+0.50 w
+0.850 0.880 0.920 RG
+40.00 614.89 515.00 18.00 re S
+BT
+/F2 8.00 Tf
+0.150 0.200 0.250 rg
+46.00 620.39 Td
+(Acessibilidade Adv. Singular) Tj
+ET
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+166.00 620.39 Td
+(Custo alto \(secretária\)) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+160.00 632.89 m 160.00 614.89 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+261.00 620.39 Td
+(Inadequado) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+255.00 632.89 m 255.00 614.89 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+356.00 620.39 Td
+(Custo elevado/complexo) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+350.00 632.89 m 350.00 614.89 l S
+BT
+/F2 8.00 Tf
+0.110 0.310 0.850 rg
+461.00 620.39 Td
+(Plano acessível \(R$ 149\)) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+455.00 632.89 m 455.00 614.89 l S
+BT
+/F2 13.50 Tf
+0.060 0.090 0.160 rg
+40.00 594.89 Td
+(4. Modelo de Negócio e Planos de Assinatura \(SaaS\)) Tj
+ET
+1.00 w
+0.850 0.880 0.920 RG
+40.00 588.89 m 555.28 588.89 l S
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 576.89 Td
+(Monetização estruturada sob o modelo de receita recorrente mensal \(MRR\), segmentada para atender desde o) Tj
+ET
+BT
+/F1 9.50 Tf
+0.150 0.200 0.250 rg
+40.00 563.39 Td
+(profissional autônomo até bancas estruturadas:) Tj
+ET
+1.20 w
+0.960 0.980 1.000 rg
+0.250 0.500 0.950 RG
+40.00 400.89 165.09 145.00 re B
+0.50 w
+0.850 0.910 1.000 rg
+48.00 521.89 72.00 12.00 re f
+BT
+/F2 7.00 Tf
+0.120 0.250 0.690 rg
+52.00 524.89 Td
+(MAIS POPULAR) Tj
+ET
+BT
+/F2 10.50 Tf
+0.060 0.090 0.160 rg
+48.00 515.89 Td
+(Advogado Singular) Tj
+ET
+BT
+/F2 13.00 Tf
+0.150 0.390 0.920 rg
+48.00 501.89 Td
+(R$ 149) Tj
+ET
+BT
+/F1 8.00 Tf
+0.400 0.450 0.500 rg
+94.68 501.89 Td
+(/mês) Tj
+ET
+0.50 w
+0.880 0.910 0.940 RG
+48.00 489.89 m 197.09 489.89 l S
+0.50 w
+0.250 0.500 0.950 rg
+50.00 479.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+56.00 479.89 Td
+(Autônomos e Unipessoais \(SUA\)) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+50.00 469.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+56.00 469.89 Td
+(Até 100 processos monitorados) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+50.00 459.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+56.00 459.89 Td
+(Secretária Digital WhatsApp 24/7) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+50.00 449.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+56.00 449.89 Td
+(Trava de segurança #jus inclusa) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+50.00 439.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+56.00 439.89 Td
+(Chat web p/ Linktree e site) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+50.00 429.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+56.00 429.89 Td
+(Resumos DataJud em tempo real) Tj
+ET
+0.60 w
+1.000 1.000 1.000 rg
+0.850 0.880 0.920 RG
+215.09 400.89 165.09 145.00 re B
+0.50 w
+0.880 0.950 0.880 rg
+223.09 521.89 72.00 12.00 re f
+BT
+/F2 7.00 Tf
+0.100 0.500 0.200 rg
+227.09 524.89 Td
+(CRESCIMENTO) Tj
+ET
+BT
+/F2 10.50 Tf
+0.060 0.090 0.160 rg
+223.09 515.89 Td
+(Plano Escritório) Tj
+ET
+BT
+/F2 13.00 Tf
+0.150 0.390 0.920 rg
+223.09 501.89 Td
+(R$ 349) Tj
+ET
+BT
+/F1 8.00 Tf
+0.400 0.450 0.500 rg
+269.77 501.89 Td
+(/mês) Tj
+ET
+0.50 w
+0.880 0.910 0.940 RG
+223.09 489.89 m 372.19 489.89 l S
+0.50 w
+0.250 0.500 0.950 rg
+225.09 479.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+231.09 479.89 Td
+(De 2 a 5 advogados associados) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+225.09 469.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+231.09 469.89 Td
+(Até 500 processos ativos) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+225.09 459.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+231.09 459.89 Td
+(Mini-Blog Jurídico SEO integrado) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+225.09 449.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+231.09 449.89 Td
+(Notificações automáticas ao cliente) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+225.09 439.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+231.09 439.89 Td
+(Painel gerencial multiusuário) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+225.09 429.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+231.09 429.89 Td
+(Suporte prioritário via WhatsApp) Tj
+ET
+0.60 w
+1.000 1.000 1.000 rg
+0.850 0.880 0.920 RG
+390.19 400.89 165.09 145.00 re B
+0.50 w
+0.880 0.950 0.880 rg
+398.19 521.89 72.00 12.00 re f
+BT
+/F2 7.00 Tf
+0.100 0.500 0.200 rg
+402.19 524.89 Td
+(CORPORATIVO) Tj
+ET
+BT
+/F2 10.50 Tf
+0.060 0.090 0.160 rg
+398.19 515.89 Td
+(Plano Corporate) Tj
+ET
+BT
+/F2 13.00 Tf
+0.150 0.390 0.920 rg
+398.19 501.89 Td
+(R$ 799) Tj
+ET
+BT
+/F1 8.00 Tf
+0.400 0.450 0.500 rg
+444.87 501.89 Td
+(/mês) Tj
+ET
+0.50 w
+0.880 0.910 0.940 RG
+398.19 489.89 m 547.28 489.89 l S
+0.50 w
+0.250 0.500 0.950 rg
+400.19 479.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+406.19 479.89 Td
+(Grandes sociedades e bancas) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+400.19 469.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+406.19 469.89 Td
+(Processos e usuários ilimitados) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+400.19 459.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+406.19 459.89 Td
+(Múltiplas instâncias de WhatsApp) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+400.19 449.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+406.19 449.89 Td
+(Integrações via API customizada) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+400.19 439.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+406.19 439.89 Td
+(Treinamento de tom de voz da IA) Tj
+ET
+0.50 w
+0.250 0.500 0.950 rg
+400.19 429.39 2.50 2.50 re f
+BT
+/F1 7.50 Tf
+0.200 0.250 0.300 rg
+406.19 429.89 Td
+(SLA 99.9% e gerente de contas) Tj
+ET
+0.80 w
+0.880 0.910 0.940 RG
+40.00 62.00 m 555.28 62.00 l S
+BT
+/F1 8.00 Tf
+0.550 0.600 0.650 rg
+40.00 50.00 Td
+(Jus-Ask LegalTech — Documento Executivo Confidencial) Tj
+ET
+BT
+/F1 8.00 Tf
+0.550 0.600 0.650 rg
+495.28 50.00 Td
+(Página 2 de 3) Tj
+ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R
+   /MediaBox [0 0 595.28 841.89]
+   /Contents 8 0 R
+   /Resources << /Font << /F1 9 0 R /F2 10 0 R /F3 11 0 R >> >>
+>>
+endobj
+8 0 obj
+<< /Length 8372 >>
+stream
+BT
+/F2 13.50 Tf
+0.060 0.090 0.160 rg
+40.00 791.89 Td
+(5. Viabilidade Financeira e Unit Economics) Tj
+ET
+1.00 w
+0.850 0.880 0.920 RG
+40.00 785.89 m 555.28 785.89 l S
+0.50 w
+0.940 0.960 1.000 rg
+40.00 716.39 515.28 57.50 re f
+0.50 w
+0.150 0.390 0.920 rg
+40.00 716.39 4.00 57.50 re f
+BT
+/F2 9.50 Tf
+0.120 0.250 0.690 rg
+52.00 761.89 Td
+(Comparativo de Custo Imbatível para o Advogado Singular:) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+52.00 748.89 Td
+(Uma secretária jurídica presencial tem custo médio de R$ 2.500,00/mês \(salário base + encargos trabalhistas) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+52.00 736.39 Td
+(+ benefícios\). Com o Jus-Ask a R$ 149,00/mês, o advogado economiza mais de 94% em custos operacionais fixos) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+52.00 723.89 Td
+(e obtém atendimento ininterrupto em feriados, noites e finais de semana.) Tj
+ET
+BT
+/F2 10.50 Tf
+0.120 0.250 0.690 rg
+40.00 700.39 Td
+(Métricas Unitárias Consolidadas \(Unit Economics\)) Tj
+ET
+0.50 w
+0.150 0.390 0.920 rg
+44.00 686.39 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 686.39 Td
+(Ticket Médio \(ARPU\): R$ 280,00 / mês ponderado pelo mix de planos.) Tj
+ET
+0.50 w
+0.150 0.390 0.920 rg
+44.00 670.89 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 670.89 Td
+(Custo de Aquisição de Clientes \(CAC\): R$ 380,00 através de marketing de conteúdo, inbound e parcerias.) Tj
+ET
+0.50 w
+0.150 0.390 0.920 rg
+44.00 655.39 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 655.39 Td
+(Payback do CAC: 1,4 meses \(recuperação acelerada do investimento em vendas\).) Tj
+ET
+0.50 w
+0.150 0.390 0.920 rg
+44.00 639.89 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 639.89 Td
+(Lifetime Value \(LTV\): R$ 5.040,00 considerando tempo de permanência médio de 18 meses.) Tj
+ET
+0.50 w
+0.150 0.390 0.920 rg
+44.00 624.39 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 624.39 Td
+(Razão LTV / CAC: 13,2x \(parâmetro de excelência para startups SaaS B2B com alta retenção\).) Tj
+ET
+0.50 w
+0.150 0.390 0.920 rg
+44.00 608.89 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 608.89 Td
+(Margem Bruta Operacional: > 85% viabilizada pela infraestrutura escalável Laravel/PHP e Gemini Flash.) Tj
+ET
+BT
+/F2 10.50 Tf
+0.120 0.250 0.690 rg
+40.00 587.39 Td
+(Projeção Financeira e Demonstração de Resultados \(3 Anos\)) Tj
+ET
+0.50 w
+0.930 0.950 0.980 rg
+40.00 553.39 515.00 20.00 re f
+0.80 w
+0.800 0.840 0.900 RG
+40.00 553.39 515.00 20.00 re S
+BT
+/F2 8.50 Tf
+0.060 0.090 0.160 rg
+46.00 559.39 Td
+(Indicador Financeiro) Tj
+ET
+BT
+/F2 8.50 Tf
+0.060 0.090 0.160 rg
+231.00 559.39 Td
+(Ano 1) Tj
+ET
+0.50 w
+0.800 0.840 0.900 RG
+225.00 573.39 m 225.00 553.39 l S
+BT
+/F2 8.50 Tf
+0.060 0.090 0.160 rg
+341.00 559.39 Td
+(Ano 2) Tj
+ET
+0.50 w
+0.800 0.840 0.900 RG
+335.00 573.39 m 335.00 553.39 l S
+BT
+/F2 8.50 Tf
+0.060 0.090 0.160 rg
+451.00 559.39 Td
+(Ano 3) Tj
+ET
+0.50 w
+0.800 0.840 0.900 RG
+445.00 573.39 m 445.00 553.39 l S
+0.50 w
+1.000 1.000 1.000 rg
+40.00 535.39 515.00 18.00 re f
+0.50 w
+0.920 0.950 1.000 rg
+335.00 535.39 110.00 18.00 re f
+0.50 w
+0.850 0.880 0.920 RG
+40.00 535.39 515.00 18.00 re S
+BT
+/F2 8.00 Tf
+0.150 0.200 0.250 rg
+46.00 540.89 Td
+(Clientes Ativos \(Bancas e Singulares\)) Tj
+ET
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+231.00 540.89 Td
+(120) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+225.00 553.39 m 225.00 535.39 l S
+BT
+/F2 8.00 Tf
+0.110 0.310 0.850 rg
+341.00 540.89 Td
+(580) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+335.00 553.39 m 335.00 535.39 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+451.00 540.89 Td
+(1.850) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+445.00 553.39 m 445.00 535.39 l S
+0.50 w
+0.970 0.980 0.990 rg
+40.00 517.39 515.00 18.00 re f
+0.50 w
+0.920 0.950 1.000 rg
+335.00 517.39 110.00 18.00 re f
+0.50 w
+0.850 0.880 0.920 RG
+40.00 517.39 515.00 18.00 re S
+BT
+/F2 8.00 Tf
+0.150 0.200 0.250 rg
+46.00 522.89 Td
+(Receita Recorrente Mensal \(MRR\)) Tj
+ET
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+231.00 522.89 Td
+(R$ 33.600) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+225.00 535.39 m 225.00 517.39 l S
+BT
+/F2 8.00 Tf
+0.110 0.310 0.850 rg
+341.00 522.89 Td
+(R$ 162.400) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+335.00 535.39 m 335.00 517.39 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+451.00 522.89 Td
+(R$ 518.000) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+445.00 535.39 m 445.00 517.39 l S
+0.50 w
+1.000 1.000 1.000 rg
+40.00 499.39 515.00 18.00 re f
+0.50 w
+0.920 0.950 1.000 rg
+335.00 499.39 110.00 18.00 re f
+0.50 w
+0.850 0.880 0.920 RG
+40.00 499.39 515.00 18.00 re S
+BT
+/F2 8.00 Tf
+0.150 0.200 0.250 rg
+46.00 504.89 Td
+(Receita Anual Consolidada \(ARR\)) Tj
+ET
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+231.00 504.89 Td
+(R$ 403.200) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+225.00 517.39 m 225.00 499.39 l S
+BT
+/F2 8.00 Tf
+0.110 0.310 0.850 rg
+341.00 504.89 Td
+(R$ 1.948.800) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+335.00 517.39 m 335.00 499.39 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+451.00 504.89 Td
+(R$ 6.216.000) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+445.00 517.39 m 445.00 499.39 l S
+0.50 w
+0.970 0.980 0.990 rg
+40.00 481.39 515.00 18.00 re f
+0.50 w
+0.920 0.950 1.000 rg
+335.00 481.39 110.00 18.00 re f
+0.50 w
+0.850 0.880 0.920 RG
+40.00 481.39 515.00 18.00 re S
+BT
+/F2 8.00 Tf
+0.150 0.200 0.250 rg
+46.00 486.89 Td
+(Custos Operacionais e Infraestrutura) Tj
+ET
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+231.00 486.89 Td
+(R$ 72.000) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+225.00 499.39 m 225.00 481.39 l S
+BT
+/F2 8.00 Tf
+0.110 0.310 0.850 rg
+341.00 486.89 Td
+(R$ 260.000) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+335.00 499.39 m 335.00 481.39 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+451.00 486.89 Td
+(R$ 680.000) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+445.00 499.39 m 445.00 481.39 l S
+0.50 w
+1.000 1.000 1.000 rg
+40.00 463.39 515.00 18.00 re f
+0.50 w
+0.920 0.950 1.000 rg
+335.00 463.39 110.00 18.00 re f
+0.50 w
+0.850 0.880 0.920 RG
+40.00 463.39 515.00 18.00 re S
+BT
+/F2 8.00 Tf
+0.150 0.200 0.250 rg
+46.00 468.89 Td
+(Margem EBITDA \(Lucro Operacional\)) Tj
+ET
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+231.00 468.89 Td
+(54,8%) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+225.00 481.39 m 225.00 463.39 l S
+BT
+/F2 8.00 Tf
+0.110 0.310 0.850 rg
+341.00 468.89 Td
+(67,1%) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+335.00 481.39 m 335.00 463.39 l S
+BT
+/F1 8.00 Tf
+0.150 0.200 0.250 rg
+451.00 468.89 Td
+(73,3%) Tj
+ET
+0.50 w
+0.850 0.880 0.920 RG
+445.00 481.39 m 445.00 463.39 l S
+BT
+/F2 13.50 Tf
+0.060 0.090 0.160 rg
+40.00 443.39 Td
+(6. Estratégia de Go-to-Market & Conformidade OAB/LGPD) Tj
+ET
+1.00 w
+0.850 0.880 0.920 RG
+40.00 437.39 m 555.28 437.39 l S
+0.50 w
+0.150 0.390 0.920 rg
+44.00 425.39 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 425.39 Td
+(Parcerias Estratégicas com Subseções da OAB e ESA: Apresentação em seminários de gestão, tecnologia e) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 412.89 Td
+(inovação jurídica com descontos especiais para a jovem advocacia e advogados singulares.) Tj
+ET
+0.50 w
+0.150 0.390 0.920 rg
+44.00 397.39 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 397.39 Td
+(Demonstração Instantânea \("Taste of Product"\): O advogado envia o número de um processo real do seu) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 384.89 Td
+(escritório para um WhatsApp demo e recebe o resumo em 3 segundos. A taxa de conversão estimada em testes) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 372.39 Td
+(práticos ultrapassa 22%.) Tj
+ET
+0.50 w
+0.150 0.390 0.920 rg
+44.00 356.89 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 356.89 Td
+(Conformidade com o Provimento 205/2021 da OAB: A plataforma atua em caráter estritamente informativo e de) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 344.39 Td
+(prestação de contas dos processos já existentes, sem mercantilização, captação indevida ou promessa de) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 331.89 Td
+(resultado.) Tj
+ET
+0.50 w
+0.150 0.390 0.920 rg
+44.00 316.39 3.00 3.00 re f
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 316.39 Td
+(Segurança da Informação e LGPD: Isolamento rigoroso multi-tenant no banco de dados, criptografia em repouso) Tj
+ET
+BT
+/F1 9.00 Tf
+0.150 0.200 0.250 rg
+56.00 303.89 Td
+(e trânsito, chaves Gemini individualizadas por escritório e mascaramento completo de logs de atendimento.) Tj
+ET
+0.80 w
+0.880 0.910 0.940 RG
+40.00 62.00 m 555.28 62.00 l S
+BT
+/F1 8.00 Tf
+0.550 0.600 0.650 rg
+40.00 50.00 Td
+(Jus-Ask LegalTech — Documento Executivo Confidencial) Tj
+ET
+BT
+/F1 8.00 Tf
+0.550 0.600 0.650 rg
+495.28 50.00 Td
+(Página 3 de 3) Tj
+ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+10 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000290 00000 n 
+0000006657 00000 n 
+0000006820 00000 n 
+0000017784 00000 n 
+0000017947 00000 n 
+0000026371 00000 n 
+0000026468 00000 n 
+0000026571 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+26677
+%%EOF
