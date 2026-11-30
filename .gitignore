@@ -25,3 +25,9 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+/scratch/
+/.claude/
+/.mcp.json
+deployment*.txt
+exemplo_gemini.py
+public/qrcode.png

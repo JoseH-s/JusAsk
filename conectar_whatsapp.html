@@ -170,6 +170,15 @@
       </ol>
     </div>
 
+    <div style="margin-top: 16px; display: flex; gap: 8px; justify-content: center;">
+      <button id="btnRefresh" onclick="forceNewQr()" style="background: rgba(56, 189, 248, 0.2); border: 1px solid #38bdf8; color: #38bdf8; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: 600;">
+        🔄 Recarregar QR Code
+      </button>
+      <button id="btnRestart" onclick="restartSession()" style="background: rgba(239, 68, 68, 0.15); border: 1px solid rgba(239, 68, 68, 0.4); color: #f87171; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: 600;">
+        ⚡ Resetar Sessão
+      </button>
+    </div>
+
     <div class="security-notice">
       🛡️ <strong>Trava de segurança ativa:</strong> O robô só responderá quando a mensagem contiver <code>#jus</code>.
       Todas as suas conversas normais são ignoradas.
@@ -178,10 +187,11 @@
 
   <script>
     const API_URL = 'http://localhost:8080';
-    const API_KEY = 'COLE_A_API_KEY_AQUI';
+    const API_KEY = '2044bff25636416a9df2e3fbc7135b6151b46e469de044b599d8f2e86b3c7d07';
     const INSTANCE = 'jusask';
 
     let isConnected = false;
+    let loading = false;
 
     async function checkState() {
       try {
@@ -204,31 +214,58 @@
           return true;
         }
       } catch (e) {
-        console.error(e);
+        console.error('Erro ao checar status:', e);
       }
       return false;
     }
 
     async function loadQrCode() {
-      if (isConnected) return;
+      if (isConnected || loading) return;
       const connected = await checkState();
       if (connected) return;
 
+      loading = true;
       try {
         const res = await fetch(`${API_URL}/instance/connect/${INSTANCE}`, {
           headers: { 'apikey': API_KEY }
         });
         const data = await res.json();
         if (data && data.base64) {
-          document.getElementById('qrWrapper').innerHTML = `<img src="${data.base64}" alt="QR Code WhatsApp" />`;
+          document.getElementById('qrWrapper').innerHTML = `<img src="${data.base64}" alt="QR Code WhatsApp" style="max-width: 260px; height: auto;" />`;
+          document.getElementById('statusBadge').className = 'badge connecting';
+          document.getElementById('statusBadge').innerHTML = '<span style="display:inline-block; width:8px; height:8px; border-radius:50%; background:#38bdf8;"></span> Aponte a câmera do WhatsApp para o QR Code';
+        } else if (data?.instance?.state === 'connecting') {
+          document.getElementById('statusBadge').innerHTML = '<span style="display:inline-block; width:8px; height:8px; border-radius:50%; background:#f59e0b;"></span> Gerando novo QR Code...';
         }
       } catch (err) {
         console.error('Erro ao buscar QR:', err);
+        document.getElementById('statusBadge').innerHTML = '<span style="display:inline-block; width:8px; height:8px; border-radius:50%; background:#ef4444;"></span> Erro de conexão com o servidor';
+      } finally {
+        loading = false;
+      }
+    }
+
+    async function forceNewQr() {
+      document.getElementById('qrWrapper').innerHTML = '<div class="spinner"></div>';
+      await loadQrCode();
+    }
+
+    async function restartSession() {
+      if (!confirm('Deseja resetar a sessão do WhatsApp para gerar um novo QR Code limpo?')) return;
+      document.getElementById('qrWrapper').innerHTML = '<div class="spinner"></div>';
+      try {
+        await fetch(`${API_URL}/instance/restart/${INSTANCE}`, {
+          method: 'PUT',
+          headers: { 'apikey': API_KEY }
+        });
+        setTimeout(forceNewQr, 3000);
+      } catch (e) {
+        console.error(e);
       }
     }
 
     loadQrCode();
-    setInterval(loadQrCode, 5000);
+    setInterval(loadQrCode, 6000);
   </script>
 </body>
 
