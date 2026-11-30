@@ -5,6 +5,7 @@ use App\Http\Controllers\BlogController;
 use App\Http\Controllers\EmpresaController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\VerificarProcessosController;
+use App\Http\Controllers\WhatsappConexaoController;
 use App\Http\Controllers\WhatsappWebhookController;
 use App\Livewire\Admin\ListaEmpresas;
 use App\Livewire\Chat\ChatPublico;
@@ -90,5 +91,7 @@ Route::middleware('auth')->group(function () {
         Route::get('/site', GerenciarSite::class)->name('site');
         Route::get('/chaves-gemini', GerenciarChavesGemini::class)->name('chaves-gemini');
         Route::get('/notificacoes', GerenciarNotificacoes::class)->name('notificacoes');
+        Route::get('/whatsapp', [WhatsappConexaoController::class, 'index'])->name('whatsapp');
+        Route::get('/whatsapp/status', [WhatsappConexaoController::class, 'status'])->name('whatsapp.status');
     });
 });
