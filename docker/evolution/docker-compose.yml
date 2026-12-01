@@ -2,7 +2,7 @@ name: evolution
 
 services:
   evolution-api:
-    image: evoapicloud/evolution-api:latest
+    image: evoapicloud/evolution-api:v2.3.8
     container_name: evolution_api
     restart: always
     depends_on:
@@ -46,6 +46,7 @@ services:
 
       # ── Logs / sessão ──────────────────────────────────────────
       LOG_LEVEL: ERROR,WARN,INFO
+      LOG_BAILEYS: error
       LOG_COLOR: "true"
       DEL_INSTANCE: "false"
       QRCODE_LIMIT: "30"
